@@ -4,7 +4,7 @@ set -u
 export PATH=$HOME/go/bin:$PATH
 KB=${KB:-$HOME/workspace/makefun/gnome-tavern/keybase-local}
 REMOTE=${REMOTE:-http://127.0.0.1:26657}
-PKG=gno.land/r/demo/splitbill
+PKG=gno.land/r/g17tyclpp2dmgf4wgyu6h3e2kwgwhukugp5jdr0s/splitbill
 ALICE=g1plc3x3tnqj20pfaxpjwpe5nc9q4amdqhlwpxjh
 BOB=g188lc4fenyv9pjpa4uqsukfrej49mtcnk5u5q7g
 CAROL=g1pq09dkq8qeyhzlzlmdwjvaug5egshp32d9s0j5
