@@ -1,0 +1,59 @@
+== 1. alice creates the table ==
+TOTAL TX COST:  1231000ugnot
+EVENTS:     [{"bytes_delta":2310,"fee_delta":{"denom":"ugnot","amount":231000},"pkg_path":"gno.land/r/demo/splitbill"}]
+INFO:       
+TX HASH:    /iGlDQdwg8Q6h9xQbXfsZDTb8KQX6MDbhC87AGC0EsU=
+
+== 2. bob joins ==
+TOTAL TX COST:  1012600ugnot
+EVENTS:     [{"bytes_delta":126,"fee_delta":{"denom":"ugnot","amount":12600},"pkg_path":"gno.land/r/demo/splitbill"}]
+INFO:       
+TX HASH:    kGd+uGefhQ3AQhwnKZCe3KbYC3cdvoTjoS/lDJO6cBI=
+
+== 3. carol joins ==
+TOTAL TX COST:  1011100ugnot
+EVENTS:     [{"bytes_delta":111,"fee_delta":{"denom":"ugnot","amount":11100},"pkg_path":"gno.land/r/demo/splitbill"}]
+INFO:       
+TX HASH:    ac6fE4AZCkWnk5+hEYfAMvltAxoBLvdjqUoheezqHX0=
+
+== 4. alice fronts 90 GNOT for everyone ==
+TOTAL TX COST:  1159100ugnot
+EVENTS:     [{"bytes_delta":1591,"fee_delta":{"denom":"ugnot","amount":159100},"pkg_path":"gno.land/r/demo/splitbill"}]
+INFO:       
+TX HASH:    R1mCILSCZOGhpMjan9aW7ww7nI9J+rbgqbJNxDbLzGU=
+
+== 5. bob fronts 60 GNOT shared by alice+bob ==
+TOTAL TX COST:  1117400ugnot
+EVENTS:     [{"bytes_delta":1174,"fee_delta":{"denom":"ugnot","amount":117400},"pkg_path":"gno.land/r/demo/splitbill"}]
+INFO:       
+TX HASH:    KSzxOiBzNEmo7219sW4N5weJizs9w4LJ6/2wSRRetQ4=
+
+== balances ==
+height: 0
+data: ("g188lc4fenyv9pjpa4uqsukfrej49mtcnk5u5q7g 0\ng1plc3x3tnqj20pfaxpjwpe5nc9q4amdqhlwpxjh 30000000\ng1pq09dkq8qeyhzlzlmdwjvaug5egshp32d9s0j5 -30000000\n" string)
+== settlement plan ==
+height: 0
+data: ("g1pq09dkq8qeyhzlzlmdwjvaug5egshp32d9s0j5 -> g1plc3x3tnqj20pfaxpjwpe5nc9q4amdqhlwpxjh : 30000000 ugnot\n" string)
+== 6. carol pays her share (30 GNOT) into the pot ==
+TOTAL TX COST:  1015900ugnot
+EVENTS:     [{"from":"g1pq09dkq8qeyhzlzlmdwjvaug5egshp32d9s0j5","to":"g1t67k7pr57sts4xlkwv027q95hkycft6cssxx0f","coins":[{"denom":"ugnot","amount":30000000}]},{"bytes_delta":159,"fee_delta":{"denom":"ugnot","amount":15900},"pkg_path":"gno.land/r/demo/splitbill"}]
+INFO:       
+TX HASH:    tXU+oDG42vP3QiPmkP9Qc1NVVTUaZLlheCuYMzHoY2w=
+
+== 7. alice distributes the pot ==
+HEIGHT:     15
+EVENTS:     [{"from":"g1t67k7pr57sts4xlkwv027q95hkycft6cssxx0f","to":"g1plc3x3tnqj20pfaxpjwpe5nc9q4amdqhlwpxjh","coins":[{"denom":"ugnot","amount":30000000}]}]
+INFO:       
+TX HASH:    9RdhCQNFyoc/KGMfbIcqqQWIgxq5OGpdqjRYd+3TvTc=
+
+== 8. alice closes the table ==
+HEIGHT:     17
+EVENTS:     []
+INFO:       
+TX HASH:    yfir/yXwYOm7yvNUQAGFU9hKdTE1dJQ/zfbDEIEAehg=
+
+== final balances ==
+height: 0
+data: ("g188lc4fenyv9pjpa4uqsukfrej49mtcnk5u5q7g 0\ng1plc3x3tnqj20pfaxpjwpe5nc9q4amdqhlwpxjh 30000000\ng1pq09dkq8qeyhzlzlmdwjvaug5egshp32d9s0j5 -30000000\n" string)
+height: 0
+data: ("party 0 \"Tavern Night\" host=g1plc3x3tnqj20pfaxpjwpe5nc9q4amdqhlwpxjh members=3 expenses=2 settled=true closed=true" string)
