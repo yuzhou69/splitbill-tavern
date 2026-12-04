@@ -14,7 +14,7 @@ Built for the **Gnome Tavern Hackathon** (Gno.land, on DoraHacks).
 3. **AddExpense** — anyone at the table records money they fronted: amount,
    a memo, and who shared it (a subset of members, or everyone).
 4. The realm continuously nets everything out (pure package
-   `gno.land/p/demo/splitbillcalc`): who is up, who is down, and the minimal
+   `gno.land/p/g17tyclpp2dmgf4wgyu6h3e2kwgwhukugp5jdr0s/splitbillcalc`): who is up, who is down, and the minimal
    set of transfers that squares the table.
 5. **PayShare** — each debtor pays exactly their share into the realm's pot
    (the transaction's send amount is verified on-chain).
@@ -29,8 +29,8 @@ balances and the settlement plan, readable by anyone on gnoweb.
 
 | Path | What |
 |---|---|
-| `gno.land/p/demo/splitbillcalc` | Pure package: netting math (`NetBalances`, `SettleTransfers`, `TotalDebt`) with unit tests |
-| `gno.land/r/demo/splitbill` | The realm: parties, expenses, escrow settlement, split-board `Render`, with unit tests incl. a full coin-flow settlement test |
+| `gno.land/p/g17tyclpp2dmgf4wgyu6h3e2kwgwhukugp5jdr0s/splitbillcalc` | Pure package: netting math (`NetBalances`, `SettleTransfers`, `TotalDebt`) with unit tests |
+| `gno.land/r/g17tyclpp2dmgf4wgyu6h3e2kwgwhukugp5jdr0s/splitbill` | The realm: parties, expenses, escrow settlement, split-board `Render`, with unit tests incl. a full coin-flow settlement test |
 
 Design notes:
 
@@ -46,11 +46,10 @@ Design notes:
 
 - Chain: `onyx-1` — RPC `https://rpc.onyx.testnets.gno.land:443`
 - Packages:
-  - `gno.land/p/demo/splitbillcalc`
-  - `gno.land/r/demo/splitbill`
+  - `gno.land/p/g17tyclpp2dmgf4wgyu6h3e2kwgwhukugp5jdr0s/splitbillcalc`
+  - `gno.land/r/g17tyclpp2dmgf4wgyu6h3e2kwgwhukugp5jdr0s/splitbill`
 - Deployer: `g17tyclpp2dmgf4wgyu6h3e2kwgwhukugp5jdr0s`
-- Live board: see the DoraHacks BUIDL page for the deployment link
-  (deployment tx hashes are recorded in the submission).
+- Live board: https://onyx.testnets.gno.land/r/g17tyclpp2dmgf4wgyu6h3e2kwgwhukugp5jdr0s/splitbill
 
 ## Run it locally
 
@@ -62,7 +61,7 @@ Requires the Gno toolchain built from source
 gno test ./...
 
 # interactive local chain with the realm preloaded
-gnodev local -paths gno.land/p/demo/splitbillcalc,gno.land/r/demo/splitbill
+gnodev local -paths gno.land/p/g17tyclpp2dmgf4wgyu6h3e2kwgwhukugp5jdr0s/splitbillcalc,gno.land/r/g17tyclpp2dmgf4wgyu6h3e2kwgwhukugp5jdr0s/splitbill
 
 # drive the whole flow from the CLI against any node
 REMOTE=http://127.0.0.1:26657 bash demo/run_flow.sh
